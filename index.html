@@ -53,14 +53,98 @@
       }
 
       body {
+        isolation: isolate;
         margin: 0;
         min-height: 100vh;
-        background: hsl(var(--background));
+        background: linear-gradient(
+          180deg,
+          hsl(var(--background)),
+          hsl(var(--muted))
+        );
+        background-attachment: fixed;
         color: hsl(var(--foreground));
         -webkit-font-smoothing: antialiased;
       }
 
+      body::before,
+      body::after {
+        position: fixed;
+        z-index: 0;
+        inset: 0;
+        pointer-events: none;
+        content: "";
+        background-repeat: repeat;
+      }
+
+      body::before {
+        background-image:
+          radial-gradient(
+            circle,
+            hsl(var(--muted-foreground) / 0.58) 2px,
+            transparent 2.8px
+          ),
+          radial-gradient(
+            circle,
+            hsl(var(--muted-foreground) / 0.48) 2.5px,
+            transparent 3.3px
+          ),
+          radial-gradient(
+            circle,
+            hsl(var(--muted-foreground) / 0.42) 1.5px,
+            transparent 2.3px
+          );
+        background-position:
+          0 0,
+          45px 35px,
+          100px 75px;
+        background-size:
+          125px 125px,
+          175px 175px,
+          225px 225px;
+        animation: snowfall 16s linear infinite;
+      }
+
+      body::after {
+        background-image:
+          radial-gradient(
+            circle,
+            hsl(var(--muted-foreground) / 0.38) 3px,
+            transparent 4px
+          ),
+          radial-gradient(
+            circle,
+            hsl(var(--muted-foreground) / 0.32) 2px,
+            transparent 3px
+          );
+        background-position:
+          35px 20px,
+          130px 90px;
+        background-size:
+          250px 250px,
+          320px 320px;
+        animation: snowdrift 25s linear infinite;
+      }
+
+      @keyframes snowfall {
+        to {
+          background-position:
+            55px 500px,
+            120px 570px,
+            210px 450px;
+        }
+      }
+
+      @keyframes snowdrift {
+        to {
+          background-position:
+            85px 550px,
+            230px 480px;
+        }
+      }
+
       main {
+        position: relative;
+        z-index: 1;
         margin: 0 auto;
         max-width: 72rem;
         padding: 4.5rem 1.5rem 5rem;
@@ -190,6 +274,29 @@
         line-height: 1.5;
       }
 
+      .card-content b {
+        display: inline-block;
+        margin-top: 0.75rem;
+        background: linear-gradient(
+          90deg,
+          #b91c1c,
+          #c2410c,
+          #a16207,
+          #15803d,
+          #1d4ed8,
+          #6d28d9
+        );
+        background-clip: text;
+        color: transparent;
+        font-size: 0.6875rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        line-height: 1;
+        text-transform: uppercase;
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
       .card-link:focus-visible {
         border-radius: var(--radius);
         outline: 2px solid hsl(var(--ring));
@@ -229,8 +336,11 @@
 
       @media (prefers-reduced-motion: reduce) {
         article,
-        article img {
+        article img,
+        body::before,
+        body::after {
           transition: none;
+          animation: none;
         }
       }
     </style>
