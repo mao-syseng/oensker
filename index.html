@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ønsker</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      font-family: system-ui, sans-serif;
+      line-height: 1.5;
+    }
+
+    body {
+      margin: 0 auto;
+      max-width: 60rem;
+      padding: 1rem;
+    }
+
+    ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+      gap: 1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    article {
+      border: 1px solid #8884;
+      border-radius: 0.5rem;
+      overflow: hidden;
+    }
+
+    article img {
+      aspect-ratio: 4 / 3;
+      display: block;
+      height: auto;
+      object-fit: cover;
+      width: 100%;
+    }
+
+    article h3,
+    article p {
+      margin: 0.5rem 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ønsker</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="anna">
+      <h2 id="anna">Anna</h2>
+      <ul>
+        <li>
+          <article>
+            <img src="public/book.svg" alt="A book" width="400" height="300">
+            <h3>A good book</h3>
+            <p><a href="https://example.com/book">See the wish</a></p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="public/headphones.svg" alt="Headphones" width="400" height="300">
+            <h3>Headphones</h3>
+            <p><a href="https://example.com/headphones">See the wish</a></p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="public/scarf.svg" alt="A scarf" width="400" height="300">
+            <h3>Wool scarf</h3>
+            <p><a href="https://example.com/scarf">See the wish</a></p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="bo">
+      <h2 id="bo">Bo</h2>
+      <ul>
+        <li>
+          <article>
+            <img src="public/lego.svg" alt="A LEGO set" width="400" height="300">
+            <h3>LEGO set</h3>
+            <p><a href="https://example.com/lego">See the wish</a></p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="public/bike.svg" alt="A bike" width="400" height="300">
+            <h3>Bike</h3>
+            <p><a href="https://example.com/bike">See the wish</a></p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="public/mug.svg" alt="A mug" width="400" height="300">
+            <h3>Coffee mug</h3>
+            <p><a href="https://example.com/mug">See the wish</a></p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="clara">
+      <h2 id="clara">Clara</h2>
+      <ul>
+        <li>
+          <article>
+            <img src="public/plant.svg" alt="A house plant" width="400" height="300">
+            <h3>House plant</h3>
+            <p><a href="https://example.com/plant">See the wish</a></p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="public/candle.svg" alt="A candle" width="400" height="300">
+            <h3>Scented candle</h3>
+            <p><a href="https://example.com/candle">See the wish</a></p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <img src="public/boardgame.svg" alt="A board game" width="400" height="300">
+            <h3>Board game</h3>
+            <p><a href="https://example.com/boardgame">See the wish</a></p>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
