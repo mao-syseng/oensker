@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ønsker</title>
+    <meta name="robots" content="noindex" />
+    <title>~(^._.)</title>
     <style>
       :root {
         color-scheme: light;
@@ -150,47 +151,11 @@
         padding: 4.5rem 1.5rem 5rem;
       }
 
-      .page-header {
-        margin-bottom: 4rem;
-        max-width: 38rem;
-      }
-
-      .eyebrow {
-        display: inline-flex;
-        align-items: center;
-        margin: 0 0 1rem;
-        border: 1px solid hsl(var(--border));
-        border-radius: 9999px;
-        background: hsl(var(--muted));
-        color: hsl(var(--muted-foreground));
-        font-size: 0.75rem;
-        font-weight: 600;
-        letter-spacing: 0.04em;
-        line-height: 1;
-        padding: 0.375rem 0.625rem;
-        text-transform: uppercase;
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(2.75rem, 8vw, 4.75rem);
-        font-weight: 700;
-        letter-spacing: -0.055em;
-        line-height: 0.95;
-      }
-
-      .page-description {
-        margin: 1.25rem 0 0;
-        color: hsl(var(--muted-foreground));
-        font-size: 1.125rem;
-        line-height: 1.7;
-      }
-
       section + section {
         margin-top: 4rem;
       }
 
-      .section-header {
+      section > div {
         align-items: center;
         display: flex;
         gap: 1rem;
@@ -204,7 +169,7 @@
         letter-spacing: -0.025em;
       }
 
-      .section-header::after {
+      section > div::after {
         background: hsl(var(--border));
         content: "";
         flex: 1;
@@ -240,7 +205,8 @@
         transform: translateY(-2px);
       }
 
-      article img {
+      article img,
+      article svg {
         aspect-ratio: 4 / 3;
         background: hsl(var(--muted));
         display: block;
@@ -250,14 +216,11 @@
         width: 100%;
       }
 
-      .ikea-image {
-        display: block;
-        width: 100%;
-        height: auto;
+      article svg {
         background: #fff;
       }
 
-      .card-link {
+      article > a {
         display: flex;
         flex-direction: column;
         height: 100%;
@@ -269,7 +232,7 @@
         transform: scale(1.015);
       }
 
-      .card-content {
+      article > a > div {
         flex: 1;
         padding: 1.25rem;
       }
@@ -281,7 +244,7 @@
         line-height: 1.5;
       }
 
-      .card-content b {
+      article > a > div b {
         display: inline-block;
         margin-top: 0.75rem;
         background: linear-gradient(
@@ -304,7 +267,7 @@
         -webkit-text-fill-color: transparent;
       }
 
-      .card-link:focus-visible {
+      article > a:focus-visible {
         border-radius: var(--radius);
         outline: 2px solid hsl(var(--ring));
         outline-offset: -3px;
@@ -322,20 +285,12 @@
           padding: 3.25rem 1rem 3.5rem;
         }
 
-        .page-header {
-          margin-bottom: 3rem;
-        }
-
         ul {
           grid-template-columns: repeat(2, minmax(0, 1fr));
         }
       }
 
       @media (max-width: 34rem) {
-        ul {
-          grid-template-columns: 1fr;
-        }
-
         section + section {
           margin-top: 3rem;
         }
@@ -354,28 +309,18 @@
   </head>
   <body>
     <main>
-      <header class="page-header">
-        <p class="eyebrow">Ønskeseddel</p>
-      </header>
-
-      <section aria-labelledby="anna">
-        <div class="section-header">
-          <h2 id="anna">Marc</h2>
+      <section>
+        <div>
+          <h2>Marc</h2>
         </div>
         <ul>
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://morfars.dk/products/q-drift?variant=53731301982555"
               >
-                <img
-                  src="public/rccar.png"
-                  alt="Q-Drift RC car"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/rccar.png" />
+                <div>
                   <h3>Sej bil</h3>
                 </div>
               </a>
@@ -384,16 +329,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.saxo.com/dk/to-mock-a-mockingbird_bog_9781958823026"
               >
-                <img
-                  src="public/mockingbird.png"
-                  alt="To Mock a Mockingbird"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/mockingbird.png" />
+                <div>
                   <h3>To Mock a Mockingbird</h3>
                 </div>
               </a>
@@ -402,16 +341,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.saxo.com/dk/flatland_edwin-abbott-abbott_paperback_9781948316040"
               >
-                <img
-                  src="public/flatland.png"
-                  alt="Flatland"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/flatland.png" />
+                <div>
                   <h3>Flatland</h3>
                 </div>
               </a>
@@ -420,24 +353,18 @@
         </ul>
       </section>
 
-      <section aria-labelledby="bo">
-        <div class="section-header">
-          <h2 id="bo">Charlie</h2>
+      <section>
+        <div>
+          <h2>Charlie</h2>
         </div>
         <ul>
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/bright-starts-fjollet-og-spruttende-hval-flere-varianter-assorteret/100392800/"
               >
-                <img
-                  src="public/whale.png"
-                  alt="Bright Starts whale toy"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/whale.png" alt="Bright Starts whale toy" />
+                <div>
                   <h3>Hval</h3>
                 </div>
               </a>
@@ -445,17 +372,9 @@
           </li>
           <li>
             <article>
-              <a
-                class="card-link"
-                href="https://morfars.dk/products/fjernstyret-gravemaskine"
-              >
-                <img
-                  src="public/digger.png"
-                  alt="Remote-controlled excavator"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+              <a href="https://morfars.dk/products/fjernstyret-gravemaskine">
+                <img src="public/digger.png" />
+                <div>
                   <h3>Fjernstyret gravemaskine</h3>
                 </div>
               </a>
@@ -464,16 +383,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/pokemon-lucario-bamse-30-cm/200345355/"
               >
-                <img
-                  src="public/lucario.png"
-                  alt="Lucario plush toy"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/lucario.png" />
+                <div>
                   <h3>Lucario bamse</h3>
                   <p>
                     Også andre pokemon bamser, bare ikke Charizard eller Gengar
@@ -485,16 +398,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/pokemon-battle-spinner-flere-varianter-assorteret/200277178/"
               >
-                <img
-                  src="public/pokemonspin.png"
-                  alt="Pokémon Battle Spinner"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/pokemonspin.png" />
+                <div>
                   <h3>Pokémon Battle Spinner</h3>
                   <b>MEGET ØNSKET</b>
                 </div>
@@ -504,16 +411,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/scoop-the-big-squij-and-squishy/200374485/"
               >
-                <img
-                  src="public/squishyduck.png"
-                  alt="Scoop the Big Squij and Squishy toy"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/squishyduck.png" />
+                <div>
                   <h3>Kæmpe ande squishy</h3>
                   <b>MEGET ØNSKET</b>
                 </div>
@@ -523,16 +424,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/action-zone-kastesaet-og-skydeskive/200365265/"
               >
-                <img
-                  src="public/kastespil.png"
-                  alt="Kastesæt og skydeskive"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/kastespil.png" />
+                <div>
                   <h3>Kastesæt og skydeskive</h3>
                 </div>
               </a>
@@ -541,16 +436,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/discovery-diy-robot-haand-saet/200262193/"
               >
-                <img
-                  src="public/robothånd.png"
-                  alt="Discovery DIY robot hand"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/robothånd.png" />
+                <div>
                   <h3>Robot hånd</h3>
                 </div>
               </a>
@@ -559,24 +448,18 @@
         </ul>
       </section>
 
-      <section aria-labelledby="clara">
-        <div class="section-header">
-          <h2 id="clara">Alva</h2>
+      <section>
+        <div>
+          <h2>Alva</h2>
         </div>
         <ul>
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/fantasy-world-karet-med-dukke/200374548/"
               >
-                <img
-                  src="public/hestekaret.png"
-                  alt="Hestekaret med dukke"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/hestekaret.png" />
+                <div>
                   <h3>Hestekaret</h3>
                 </div>
               </a>
@@ -585,16 +468,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/spin-master-gabbys-dukkehus-fe-33-cm/200373455/"
               >
-                <img
-                  src="public/gabby.png"
-                  alt="Gabby's Dollhouse fairy doll"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/gabby.png" />
+                <div>
                   <h3>Gabby's dukkehus fe</h3>
                 </div>
               </a>
@@ -603,16 +480,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/scoop-the-big-squij-and-squishy/200374485/"
               >
-                <img
-                  src="public/squishyduck.png"
-                  alt="Scoop the Big Squij and Squishy toy"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/squishyduck.png" />
+                <div>
                   <h3>Kæmpe ande squishy</h3>
                 </div>
               </a>
@@ -621,16 +492,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/games-for-fun-arcade-gigant-klo-kran/200367792/"
               >
-                <img
-                  src="public/klomaskine.png"
-                  alt="Arcade claw machine"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/klomaskine.png" />
+                <div>
                   <h3>Klo-maskine</h3>
                   <b>MEGET ØNSKET</b>
                 </div>
@@ -640,16 +505,10 @@
           <li>
             <article>
               <a
-                class="card-link"
                 href="https://www.br.dk/produkter/action-zone-kastesaet-og-skydeskive/200365265/"
               >
-                <img
-                  src="public/kastespil.png"
-                  alt="Kastesæt og skydeskive"
-                  width="400"
-                  height="300"
-                />
-                <div class="card-content">
+                <img src="public/kastespil.png" />
+                <div>
                   <h3>Kastesæt og skydeskive</h3>
                 </div>
               </a>
@@ -658,19 +517,16 @@
         </ul>
       </section>
       <section aria-labelledby="maja">
-        <div class="section-header">
+        <div>
           <h2 id="maja">Maja</h2>
         </div>
         <ul>
           <li>
             <article>
-              <a class="card-link" href="https://www.ikea.com/dk/da/gift-cards/">
+              <a href="https://www.ikea.com/dk/da/gift-cards/">
                 <svg
-                  class="ikea-image"
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 400 300"
-                  width="400"
-                  height="300"
                   aria-hidden="true"
                   focusable="false"
                 >
@@ -682,9 +538,11 @@
                     font-size="80"
                     font-weight="900"
                     text-anchor="middle"
-                  >IKEA</text>
+                  >
+                    IKEA
+                  </text>
                 </svg>
-                <div class="card-content">
+                <div>
                   <h3>Ikea gavekort</h3>
                 </div>
               </a>
